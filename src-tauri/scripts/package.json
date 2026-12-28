@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright-core": "^1.49.0"
+  },
+  "description": "Worker lokal AkariuJualan",
+  "name": "akarijualan-worker",
+  "private": true,
+  "version": "0.1.0"
+}
